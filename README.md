@@ -15,6 +15,14 @@ Each project focuses on core ML concepts such as:
 - Basic classification/regression tasks
 - Small ML experiments for learning purposes
 
+## Models discussed
+### Regression
+- [Linear Regression](House_price/)
+- [Random Forest Regressor](House_price/)
+
+### Classification
+- [Random Forest Classifier](Titanic/)
+
 ## Purpose
 This repo is meant as a learning resource:  
 simple implementations, clear structure, and easy-to-follow notebooks to understand the fundamentals of ML.
